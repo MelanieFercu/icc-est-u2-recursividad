@@ -15,7 +15,6 @@ public class App {
         System.out.println("El texto es palindromo: " + (res ? "Si" : "No"));
     }
     
-
     private static boolean isPalindromo(String texto, int inicio, int fin) {
         //Caso base
         if(inicio >= fin){
@@ -68,9 +67,6 @@ public class App {
 
 
     }
-
-
-
 
     /**
      * Suma de enteros consecutivos
